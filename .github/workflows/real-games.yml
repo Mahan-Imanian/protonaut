@@ -36,11 +36,12 @@ env:
   GODOT_ZIP_SHA512: 9aa00f7a605200940bce3027a567b782f49bd8e940dd06ae9e987bd65aee1b1467edd56ed84fcdcbdd44354bf613bdbb4e5d2913e925850368e150c59ed54c65
   GODOT_TPZ_SHA512: ca4d71c4d7b81dfc15d1a98baa07534aa95b03fdda78a0075b06672e1648d2e5f40980c9adc28d23e1b92e732ee7bf3461997aa804af74ec2fcd7a93ccb84079
   DEMOS_COMMIT: b761b4cd5718a7118f2c95eb55f181d0a5f004f1
-  # Chocolate Doom 3.0.1 (GPL-2.0) from chocolate-doom.org; the archive's PGP
+  # Chocolate Doom 3.0.1 (GPL-2.0) from the project's GitHub release, the same
+  # archive chocolate-doom.org used to host (its old path now 404s). The PGP
   # signature by Simon Howard (6D2C117E0310664497AA9546F6C2EE9C23354344) was
   # verified before pinning. Freedoom 0.13.0 (BSD-3-Clause) is unsigned; its
   # hash is pinned as first downloaded.
-  CHOCOLATE_URL: https://www.chocolate-doom.org/downloads/3.0.1/chocolate-doom-3.0.1-win32.zip
+  CHOCOLATE_URL: https://github.com/chocolate-doom/chocolate-doom/releases/download/chocolate-doom-3.0.1/chocolate-doom-3.0.1-win32.zip
   CHOCOLATE_SHA256: f038d1db11df5984e9f6a1dd9ff554b7d09554bbc6500c247d7dae67e3dad502
   FREEDOOM_URL: https://github.com/freedoom/freedoom/releases/download/v0.13.0/freedoom-0.13.0.zip
   FREEDOOM_SHA256: 3f9b264f3e3ce503b4fb7f6bdcb1f419d93c7b546f4df3e874dd878db9688f59

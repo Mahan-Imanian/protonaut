@@ -13,7 +13,7 @@ first checked by hand against the screenshots below.
 | OpenTTD 15.3 (GPL-2.0) with OpenGFX 8.0 | Official Windows release and base graphics from cdn.openttd.org | OpenGL through Wine, falling back to OpenTTD's software renderer |
 | Godot 4.7.2 3D platformer demo (MIT), Vulkan export | Exported for Windows in CI from the official `godot-demo-projects` repository, pinned commit | Godot Forward+ on Vulkan (winevulkan → lavapipe) |
 | The same demo, Direct3D 12 export | As above, with `rendering_device/driver.windows="d3d12"` | Godot Forward+ on Direct3D 12 through vkd3d-proton → lavapipe |
-| Chocolate Doom 3.0.1 (GPL-2.0), 32-bit, with the Freedoom: Phase 1 0.13.0 IWAD (BSD-3-Clause) | Official win32 release from chocolate-doom.org (PGP signature checked before pinning) and Freedoom's GitHub release | SDL2's 2D renderer in a 32-bit process; which backend SDL chose (Direct3D 9, Direct3D 11 or OpenGL) is **not identified** |
+| Chocolate Doom 3.0.1 (GPL-2.0), 32-bit, with the Freedoom: Phase 1 0.13.0 IWAD (BSD-3-Clause) | Official win32 release from Chocolate Doom's GitHub release (PGP signature checked before pinning) and Freedoom's GitHub release | SDL2's 2D renderer in a 32-bit process; which backend SDL chose (Direct3D 9, Direct3D 11 or OpenGL) is **not identified** |
 
 Godot's own log, written next to the build and read after the run, proves
 which renderer ran: `D3D12 11_0 - Forward+ - Using Device #0: … llvmpipe`
