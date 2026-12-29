@@ -137,6 +137,10 @@ Version 0.3 is **experimental**. The CLI, report schema and action inputs may ch
 
 `cargo test --workspace` runs without Proton or a Steam Deck. See [CONTRIBUTING.md](CONTRIBUTING.md) and [docs/development.md](docs/development.md). Reports comparing results with a real device are the most useful thing you can send.
 
+## Support Protonaut
+
+Protonaut is free to use. If it helps you, you can support its development through [GitHub Sponsors](https://github.com/sponsors/Mahan-Imanian) or [Buy Me a Coffee](https://buymeacoffee.com/mahan.imanian).
+
 ## License
 
 Licensed under the [Apache License, Version 2.0](LICENSE). If you redistribute Protonaut or a modified version, you must keep the copyright notices and the [NOTICE](NOTICE) file and mark the files you changed. The license grants no rights to the Protonaut name or logo. Contributions are licensed the same way unless you state otherwise.
